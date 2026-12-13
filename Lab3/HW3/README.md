@@ -59,8 +59,5 @@ util.pde 补齐二维 Sutherland–Hodgman 多边形裁剪，支持顺时针及�
 
 ![拉近后线框止于画布边界](screenshots/clip.png)
 
-## 验证与 AI 使用说明
-
+## 验证
 在 macOS 的 Processing 4.5.8 Java Mode 编译通过。测试副本加载了 cube.obj 和 suzanne.obj，截图由运行中的画布保存。数值测试覆盖模型矩阵与逆矩阵的往返、三角形深度插值、六个裁剪面的交点，以及立方体中心像素保留近面深度。测试副本通过代码设置观察角度和距离。
-
-使用 OpenAI Codex 阅读作业说明和模板、编写上述算法与鼠标控制代码、运行编译和测试，并整理截图及本说明。
